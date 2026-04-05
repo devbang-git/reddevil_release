@@ -1,0 +1,19 @@
+{
+    "sw_ver": "v0.1.5",
+    "source": 2,
+    "interface": 0,
+    "search": 0,
+    "db_file": "d:\\tmp\\GEN12_TCP_GB1.accdb",
+    "db_table": "VCP_CONF_LIST",
+    "excel_file": "d:\\00.devTool\\AutoCon\\Gen12.xlsx",
+    "cert_folder": "D:/08.Image/Gen12/00.Cert",
+    "action_list": "dev_certs_gbkey_action_list.json",
+    "enable_variant": true,
+    "variant_file": "na_dev.json",
+    "adb_tool": "d:\\03.WorkSpace\\04.Python\\tmp_test\\tools\\adb.exe",
+    "adb_main_serial": "12345678",
+    "adb_sub_serial": "0123456789ABCDEF",
+    "tdm_tool": "d:\\03.WorkSpace\\04.Python\\tmp_test\\tools\\tdm_tool",
+    "log_trace_view": true,
+    "log_save": false
+}
